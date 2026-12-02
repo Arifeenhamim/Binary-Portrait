@@ -83,7 +83,3 @@ Works in any modern browser with Canvas 2D support (Chrome, Edge, Firefox, Safar
 📜 License
 
 Released under the MIT License.
-
-👤 Author
-
-Sultanul Arifeen Hamim Lecturer, Department of Computer Science, American International University-Bangladesh (AIUB)
