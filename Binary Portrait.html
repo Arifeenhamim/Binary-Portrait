@@ -172,7 +172,7 @@ function setupFace() {
   };
 }
 
-// ---------- input ----------
+
 addEventListener('mousemove', e => { mouse = { x: e.clientX, y: e.clientY }; lastMove = performance.now(); });
 addEventListener('touchmove', e => { const t = e.touches[0]; mouse = { x: t.clientX, y: t.clientY }; lastMove = performance.now(); }, { passive: true });
 addEventListener('keydown', e => {
@@ -184,7 +184,7 @@ addEventListener('keydown', e => {
   else if (k === 'h' && img) $('#bar').classList.toggle('hidden');
 });
 
-// ---------- animation state ----------
+
 function updateGaze(now) {
   if (face && mouse && now - lastMove < 4000) {
     const r = cv.getBoundingClientRect();
